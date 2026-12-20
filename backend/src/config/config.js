@@ -43,6 +43,7 @@ module.exports = {
   cors: {
     allowedOrigins: [
       envVars.FRONTEND_URL ? new URL(envVars.FRONTEND_URL).origin : null,
+      'https://nigertoday-frontend.vercel.app',
       'https://nigertodaysubscriptionmanager.vercel.app',
       ...(envVars.NODE_ENV === 'development'
         ? ['http://localhost:3000', 'http://localhost:3001']

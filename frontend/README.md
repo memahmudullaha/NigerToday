@@ -3,7 +3,7 @@
 ## Run locally
 
 1. Start the backend on port `3000` with its MongoDB and JWT environment variables configured.
-2. Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_API_URL` to the backend API base URL.
+2. Copy `.env.example` to `.env.local`. `NEXT_PUBLIC_API_URL` must be the backend API base URL, including `/api/v1`.
 3. Install frontend dependencies with `npm install`, then run:
 
    ```bash

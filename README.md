@@ -80,14 +80,14 @@ Deploy the frontend and backend as separate Vercel projects:
 - Frontend project root: `frontend`
 - Backend project root: `backend`
 
-Set `NEXT_PUBLIC_API_URL` on the frontend project to the backend URL followed by `/api/v1`.
+Set `NEXT_PUBLIC_API_URL` on the frontend Vercel project to `https://niger-today-vi6r.vercel.app/api/v1`.
 
 Set these variables on the backend project:
 
 - `NODE_ENV=production`
 - `MONGODB_URL`
 - `JWT_SECRET`
-- `FRONTEND_URL` (the frontend origin, such as `https://your-site.vercel.app`)
+- `FRONTEND_URL=https://nigertoday-frontend.vercel.app`
 - `CRON_SECRET`
 - `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, and `EMAIL_FROM` for email
 
