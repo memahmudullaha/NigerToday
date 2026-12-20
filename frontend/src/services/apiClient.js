@@ -1,7 +1,11 @@
 export const AUTH_STORAGE_KEY = "nigertoday_auth";
 export const AUTH_CHANGED_EVENT = "nigertoday-auth-changed";
 
-const configuredApiUrl = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:3000").replace(/\/+$/, "");
+const defaultApiUrl =
+  process.env.NODE_ENV === "production"
+    ? "https://niger-today-vi6r.vercel.app/api/v1"
+    : "http://localhost:3000/api/v1";
+const configuredApiUrl = (process.env.NEXT_PUBLIC_API_URL || defaultApiUrl).replace(/\/+$/, "");
 const API_BASE_URL = /\/api\/v1$/i.test(configuredApiUrl)
   ? configuredApiUrl
   : `${configuredApiUrl}/api/v1`;
